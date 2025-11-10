@@ -1,0 +1,53 @@
+services:
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_HOST_API: http://localhost:3000/api
+    container_name: fe-performance-appraisal
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+    networks:
+      - network-performance-appraisal
+
+  backend:
+    build: ./backend
+    container_name: be-performance-appraisal
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./backend/.env.example
+    volumes:
+      - repository:/app/repo
+    depends_on:
+      database:
+        condition: service_healthy
+    networks:
+      - network-performance-appraisal
+
+  database:
+    image: mysql:9
+    container_name: db-performance-appraisal
+    restart: always
+    environment:
+      MYSQL_DATABASE: dummy_database
+      MYSQL_ROOT_PASSWORD: rahasia
+      # MYSQL_USER: nasigoreng
+      # MYSQL_PASSWORD: rahasia
+    # volumes:
+    #   - mysql_data:/var/lib/mysql
+    ports:
+      - "3307:3306"
+    networks:
+      - network-performance-appraisal
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 5s
+
+networks:
+  network-performance-appraisal:
+volumes:
+  #   mysql_data:
+  repository:

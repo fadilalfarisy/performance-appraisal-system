@@ -1,0 +1,6 @@
+[{"criteria_id":"058069e3-bbdb-11f0-a36f-088fc37e4f3e", "criteria":"Quantity", "weight":25, "description":"Amount produced product", "criteria_type":"BENEFIT"},
+ {"criteria_id":"058150a2-bbdb-11f0-a36f-088fc37e4f3e", "criteria":"Quality", "weight":25, "description":"Amount defect product", "criteria_type":"BENEFIT"},
+ {"criteria_id":"0581f752-bbdb-11f0-a36f-088fc37e4f3e", "criteria":"Running Instruction ", "weight":15, "description":"SOP or work guideline violation", "criteria_type":"BENEFIT"},
+ {"criteria_id":"05828348-bbdb-11f0-a36f-088fc37e4f3e", "criteria":"Discipline", "weight":15, "description":"Attendance percentage", "criteria_type":"BENEFIT"},
+ {"criteria_id":"05832012-bbdb-11f0-a36f-088fc37e4f3e", "criteria":"Responsibility", "weight":10, "description":"Description about commitment to work", "criteria_type":"BENEFIT"},
+ {"criteria_id":"0583a855-bbdb-11f0-a36f-088fc37e4f3e", "criteria":"Religiosity", "weight":10, "description":"Description about productivity and time optimization", "criteria_type":"BENEFIT"}]

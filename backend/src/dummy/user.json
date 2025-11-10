@@ -1,0 +1,8 @@
+[{"user_id":"3738a16d-bc3a-11f0-a36f-088fc37e4f3e", "username":"HDCUT123", "password":"$2b$10$1ZKdqkOoA.C2BPIS00DUeueQxFqzoie7MGGOpI.Fkrv85fXrnLbpS", "role":"HEAD DEPARTMENT CUTTING"},
+ {"user_id":"b9aabe98-bc34-11f0-a36f-088fc37e4f3e", "username":"ADM1234", "password":"$2b$10$.GbjAAvnqa8VLoD5/dZZ4Ost1c1XTLarFQ8xmq5co5e8.TGJONoOW", "role":"ADMINISTRATOR"},
+ {"user_id":"b9ac4007-bc34-11f0-a36f-088fc37e4f3e", "username":"GM1234", "password":"$2b$10$uBcAarY3CoeEZ0TMBHngD.t3dAAK.MZoxvt5CtJrEavK0nzGkI2pS", "role":"GENERAL MANAGER"},
+ {"user_id":"b9ac4a8c-bc34-11f0-a36f-088fc37e4f3e", "username":"MPRO1234", "password":"$2b$10$f4abP/NRV9P8qYeif8nuw.i1kHmzXw7IsZvERDW2lPRlBdCoE5PZC", "role":"PRODUCTION MANAGER"},
+ {"user_id":"b9ac4d7c-bc34-11f0-a36f-088fc37e4f3e", "username":"MHRD1234", "password":"$2b$10$61c2vPqPv.IVfmBsSX59GeBaLHxiGhJHkL3NzQHeqx50difpoPbLm", "role":"HUMAN RESOURCE MANAGER"},
+ {"user_id":"b9ac4eeb-bc34-11f0-a36f-088fc37e4f3e", "username":"HRD1234", "password":"$2b$10$VuLRBz.QraTMxm29B3u0/uAl60U6ch/I2ygqE9/uofN79THQTJSZC", "role":"HUMAN RESOURCE"},
+ {"user_id":"b9ac510b-bc34-11f0-a36f-088fc37e4f3e", "username":"HDSEW123", "password":"$2b$10$CdraQNSvZgz2xipzCjS33Ov3xWtVLYle6iECcFE3/LrjyvNracNbW", "role":"HEAD DEPARTMENT SEWING"},
+ {"user_id":"b9ac52f3-bc34-11f0-a36f-088fc37e4f3e", "username":"SSEW123", "password":"$2b$10$BrUCT4xvgtEDj9n4n5FGfuwNv4vsMznC6CmkvaoWNpX8BEo9TfrpC", "role":"SUPERVISOR SEWING"}]
